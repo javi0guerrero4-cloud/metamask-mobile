@@ -39649,7 +39649,7 @@ __metadata:
     react-native-get-random-values: "npm:^2.0.0"
     react-native-gzip: "patch:react-native-gzip@npm%3A1.1.0#~/.yarn/patches/react-native-gzip-npm-1.1.0.patch"
     react-native-i18n: "patch:react-native-i18n@npm%3A2.0.15#~/.yarn/patches/react-native-i18n-npm-2.0.15-7f3cf7cee6.patch"
-    react-native-in-app-review: "npm:^4.3.3"
+    react-native-in-app-review: "npm:^4.4.2"
     react-native-inappbrowser-reborn: "npm:^3.7.0"
     react-native-jazzicon: "npm:^0.1.2"
     react-native-keyboard-aware-scroll-view: "npm:^0.9.5"
@@ -45469,10 +45469,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"react-native-in-app-review@npm:^4.3.3":
-  version: 4.3.3
-  resolution: "react-native-in-app-review@npm:4.3.3"
-  checksum: 10/bfa4b24cd89819831ab95703c36afb616b463ceb8934f45134145a588770efc8b5521ab53be5735600f4375187656948e6c70db2cff9cfc3ccd2c1dde9129284
+"react-native-in-app-review@npm:^4.4.2":
+  version: 4.4.2
+  resolution: "react-native-in-app-review@npm:4.4.2"
+  checksum: 10/06aa74240a0b5eea031981148d18f8961cb9ac32be5dad0f6ca7ba1beb6bf09b78e64c36bcdc8e0c3ddc6a08cf88d7f14db4eab07eb1a7a1f3336c00cb9a135d
   languageName: node
   linkType: hard
 
